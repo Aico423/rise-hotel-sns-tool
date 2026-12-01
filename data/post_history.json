@@ -3813,6 +3813,37 @@
         "instagram": "17985646686135858",
         "facebook": "1873424720645608"
       }
+    },
+    {
+      "date": "2026-12-01",
+      "posts": {
+        "x": {
+          "material_id": "7c99df2a96c7",
+          "text_id": "38f0416f7668"
+        },
+        "instagram": {
+          "material_id": "426699cc6778",
+          "text_id": "00cf54e3ecb4",
+          "post_id": "17915301534657170"
+        },
+        "facebook": {
+          "material_id": "1c8c487ca320",
+          "text_id": "40e5f041c43d",
+          "post_id": "1728562228681292"
+        },
+        "google": {
+          "material_id": "3fec3b81c8c6",
+          "text_id": "38f0416f7668"
+        }
+      },
+      "platforms_posted": [
+        "instagram",
+        "facebook"
+      ],
+      "post_ids": {
+        "instagram": "17915301534657170",
+        "facebook": "1728562228681292"
+      }
     }
   ]
 }
