@@ -4076,6 +4076,40 @@
         "instagram": "18383456230213902",
         "facebook": "2048095939200553"
       }
+    },
+    {
+      "date": "2026-12-09",
+      "posts": {
+        "x": {
+          "material_id": "75c0e80916de",
+          "text_id": "48a05a909e9a",
+          "post_id": "2130550207892934765"
+        },
+        "instagram": {
+          "material_id": "7115540760d6",
+          "text_id": "48a05a909e9a",
+          "post_id": "18141151099734323"
+        },
+        "facebook": {
+          "material_id": "a60dd8dd307c",
+          "text_id": "48a05a909e9a",
+          "post_id": "1725589012565383"
+        },
+        "google": {
+          "material_id": "2cd03d747b50",
+          "text_id": "38f0416f7668"
+        }
+      },
+      "platforms_posted": [
+        "x",
+        "instagram",
+        "facebook"
+      ],
+      "post_ids": {
+        "x": "2130550207892934765",
+        "instagram": "18141151099734323",
+        "facebook": "1725589012565383"
+      }
     }
   ]
 }
